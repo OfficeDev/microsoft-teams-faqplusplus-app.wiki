@@ -13,3 +13,18 @@ For more details about QnAMaker, please refer to the [QnAMaker Documentation](ht
 The FAQ++ Bot is built using [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/dotnet/bot-builder-dotnet-sdk-quickstart?view=azure-bot-service-4.0) and [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.2).
 
 The app implements a conversation to interact with the end user to query the knowledge base. In the case that a user receives an answer from the knowledge base which is not satisfactory, the app will provision the opportunity to ask experts through a command menu.
+
+## Bot Commands
+The user can interact with the FAQ++ bot using the following commands:
+1. Take a tour
+2. Ask an expert
+
+### Take a tour
+When an end user clicks on the command that reads *Take a tour*, a message is posted to the bot. The bot would then return a carousel of cards delineating the functionality.
+
+### Ask an expert
+Whenever a user clicks on the command that reads *Ask an expert*, a message is posted to the bot. In response, the bot would post an adaptive card which contains a form. The form would let users input the following information: their first name, their company email address, and their question for the expert. At the bottom of the form would be a button that reads *Submit*.
+
+When the *Submit* button is clicked, the following actions happen:
+1. There is an inplace update - letting the user know that their question has been received and posted
+2. A message will be posted to the General channel of the SME team.
