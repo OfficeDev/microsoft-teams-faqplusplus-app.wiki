@@ -11,3 +11,5 @@ For more details about QnAMaker, please refer to the [QnAMaker Documentation](ht
 
 # FAQ++ Bot
 The FAQ++ Bot is built using [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/dotnet/bot-builder-dotnet-sdk-quickstart?view=azure-bot-service-4.0) and [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.2).
+
+The app implements a conversation to interact with the end user to query the knowledge base. In the case that a user receives an answer from the knowledge base which is not satisfactory, the app will provision the opportunity to ask experts through a command menu.
