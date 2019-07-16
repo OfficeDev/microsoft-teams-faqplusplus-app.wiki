@@ -16,3 +16,4 @@ The **BotConfig** table stores data about the necessary configurations that are 
 -----------|---------
 KbId       | This is the knowledge base Id for which the bot can return answers from the QnA Maker.
 TeamId     | The team Id which the bot can be able to post messages whenever the end user asks for an expert's assistance with a query.
+WelcomeMessage | The welcome message is a configurable text that the bot would send to the user the very first time that a user installs the bot in a personal scope.
