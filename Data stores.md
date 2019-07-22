@@ -9,11 +9,12 @@ All these resources are created in your Azure subscription. None are hosted dire
 
 # Storage account
 
-## BotConfig Table
-The **BotConfig** table stores data about the necessary configurations that are required for the bot. The following attributes are stored:
+## ConfigurationInfo Table
+The **ConfigurationInfo** table stores data about the necessary configurations that are required for the bot. The following attributes are stored:
 
 |Attribute | Comment|
 -----------|---------
-KbId       | This is the knowledge base Id for which the bot can return answers from the QnA Maker.
-TeamId     | The team Id which the bot can be able to post messages whenever the end user asks for an expert's assistance with a query.
+KnowledgeBaseId       | This is the knowledge base Id for which the bot can return answers from the QnA Maker.
+MSTeamId     | The team Id which the bot can be able to post messages whenever the end user asks for an expert's assistance with a query.
+StaticTabText | The static tab text, would be the standard text that is displayed in the help tab which will be installed along with the bot in a personal scope.
 WelcomeMessage | The welcome message is a configurable text that the bot would send to the user the very first time that a user installs the bot in a personal scope.
