@@ -18,3 +18,18 @@ KnowledgeBaseId       | This is the knowledge base Id for which the bot can retu
 MSTeamId     | The team Id which the bot can be able to post messages whenever the end user asks for an expert's assistance with a query.
 StaticTabText | The static tab text, would be the standard text that is displayed in the help tab which will be installed along with the bot in a personal scope.
 WelcomeMessage | The welcome message is a configurable text that the bot would send to the user the very first time that a user installs the bot in a personal scope.
+
+## TicketInfo Table
+The **TicketInfo** table stores data about tickets (or requests) that are posted to the SME Team by the bot on behalf of a user. The following attributes are stored:
+
+|Attribute | Comment|
+-----------|---------
+AssignedTo | The SME user that is assigned a ticket. Note, in the context of FAQ++ app template, once the status of a ticket is updated by a SME user, the ticket will be assigned to the same SME user.
+CardActivityId | 
+DateAssigned | The date and time when the SME user has assigned the ticket to themselves.
+DateCreated | The date and time when the ticket was posted by the FAQ++ Bot to the SME Team on behalf of the user.
+OpenedBy | The alias of the SME user that has updated the status of the ticket.
+OpenedByConverationId | The id of the conversation in the SME Team general channel in which the ticket was posted.
+Status | The status of the ticket - which is represented by an integer value. 0 represents Open; 1 represents Assigned; and 2 represents Closed
+Text | Having the necessary comments (if applicable)
+ThreadConversationId | The thread id which replies can be posted to
