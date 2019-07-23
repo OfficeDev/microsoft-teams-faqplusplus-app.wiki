@@ -30,6 +30,6 @@ DateAssigned | The date and time when the SME user has assigned the ticket to th
 DateCreated | The date and time when the ticket was posted by the FAQ++ Bot to the SME Team on behalf of the user.
 OpenedBy | The alias of the SME user that has updated the status of the ticket.
 OpenedByConverationId | The id of the conversation in the SME Team general channel in which the ticket was posted.
-Status | The status of the ticket - which is represented by an integer value. 0 represents Open; 1 represents Assigned; and 2 represents Closed
+Status | The status of the ticket - which is represented by an integer value. 0 represents Open; 1 represents Assigned; and 2 represents Closed.
 Text | Having the necessary comments (if applicable)
-ThreadConversationId | The thread id which replies can be posted to
+ThreadConversationId | The thread id to which the replies can be posted.

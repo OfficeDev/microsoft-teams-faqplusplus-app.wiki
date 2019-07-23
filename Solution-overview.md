@@ -31,4 +31,4 @@ When the *Submit* button is clicked, the following actions happen:
 2. A message will be posted to the General channel of the SME team.
 
 # Messaging Extension
-The Messaging Extension is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0) and [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.2)
+The Messaging Extension is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0) and [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.2). The messaging extension would allow for SME users to be able to view tickets based on two criteria: status and date. 
