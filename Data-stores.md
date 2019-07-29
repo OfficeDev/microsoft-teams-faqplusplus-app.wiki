@@ -37,6 +37,8 @@ The **TicketInfo** table stores data about tickets (or requests) that are posted
 |AssignedTo|The SME user that a ticket is assigned to.
 |AssignedToObjectId|The AAD Object ID of the SME user that has self-assigned a ticket.
 |ThreadConversationId|The conversationId in the context of the SME team General channel.
+|KbEntryQuestion|The exact question that is stored in the knowledge base.
+|KbEntryResponse|The response that is tied to the question in the knowledge base.
 |OpenedByFirstName|The first name of the user who opened a ticket.
 |OpenedByObjectId|The AAD Object ID of the user that opened a ticket.
 |OpenedByUpn|The email address of the person who opened a ticket
