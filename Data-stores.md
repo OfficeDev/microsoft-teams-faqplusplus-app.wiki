@@ -24,12 +24,20 @@ The **TicketInfo** table stores data about tickets (or requests) that are posted
 
 |Attribute | Comment|
 -----------|---------
-AssignedTo | The SME user that is assigned a ticket. Note, in the context of FAQ++ app template, once the status of a ticket is updated by a SME user, the ticket will be assigned to the same SME user.
-CardActivityId | The activity id which will uniquely identify the ticket.
-DateAssigned | The date and time when the SME user has assigned the ticket to themselves.
-DateCreated | The date and time when the ticket was posted by the FAQ++ Bot to the SME Team on behalf of the user.
-OpenedBy | The alias of the SME user that has updated the status of the ticket.
-OpenedByConverationId | The id of the conversation in the SME Team general channel in which the ticket was posted.
-Status | The status of the ticket - which is represented by an integer value. 0 represents Open; 1 represents Assigned; and 2 represents Closed.
-Text | Having the necessary comments (if applicable)
-ThreadConversationId | The thread id to which the replies can be posted.
+|RowKey|The RowKey is a random generated GUID which also represents the TicketId.
+|Timestamp|The date and time at which the ticket was created.
+|CardActivityId|This is the activityId which represents the activity of when a ticket has been created.
+|DateAssigned|The date which a ticket has been assigned to a SME.
+|DateCreated|The date which a new ticket has been created.
+|OpenedBy|The end user that has opened the newly created ticket.
+|OpenedByConversationId|The 1:1 conversation btween the bot and the user in which the ticket was created and posted to the SME team.
+|Status|The status of the ticket which could represent either of 3: 0 for Closed; 1 for Open; or 2 for Assigned.
+|Text|The user provided text for the description.
+|TicketId|This is a random GUID which will be pivotal in updating the ticket status.
+|AssignedTo|The SME user that a ticket is assigned to.
+|AssignedToObjectId|The AAD Object ID of the SME user that has self-assigned a ticket.
+|ThreadConversationId|The conversationId in the context of the SME team General channel.
+|OpenedByFirstName|The first name of the user who opened a ticket.
+|OpenedByObjectId|The AAD Object ID of the user that opened a ticket.
+|OpenedByUpn|The email address of the person who opened a ticket
+|EndUserTitle|The title of the end user request
