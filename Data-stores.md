@@ -14,8 +14,8 @@ The **ConfigurationInfo** table stores data about the necessary configurations t
 
 |Attribute | Comment|
 -----------|---------
-KnowledgeBaseId       | This is the knowledge base Id for which the bot can return answers from the QnA Maker.
-MSTeamId     | The team Id which the bot can be able to post messages whenever the end user asks for an expert's assistance with a query.
+KnowledgeBaseId | This is the knowledge base Id for which the bot can return answers from the QnA Maker.
+MSTeamId | The team Id which the bot can be able to post messages whenever the end user asks for an expert's assistance with a query.
 StaticTabText | The static tab text, would be the standard text that is displayed in the help tab which will be installed along with the bot in a personal scope. The static tab text will be configured by the configurator application, and is publically accessible with no authentication.
 WelcomeMessage | The welcome message is a configurable text that the bot would send to the user the very first time that a user installs the bot in a personal scope.
 
@@ -30,16 +30,16 @@ The **TicketInfo** table stores data about tickets (or requests) that are posted
 |DateAssigned|The date which a ticket has been assigned to a SME.
 |DateCreated|The date which a new ticket has been created.
 |OpenedBy|The end user that has opened the newly created ticket.
-|OpenedByConversationId|The 1:1 conversation btween the bot and the user in which the ticket was created and posted to the SME team.
-|Status|The status of the ticket which could represent either of 3: 0 for Closed; 1 for Open; or 2 for Assigned.
+|OpenedByConversationId|The 1:1 conversation btween the bot and the end user in which the ticket was created and posted to the SME team.
+|Status|The status of the ticket which is one of two possible states: 0 for Open and 1 for Closed.
 |Text|The user provided text for the description.
 |TicketId|This is a random GUID which will be pivotal in updating the ticket status.
-|AssignedTo|The SME user that a ticket is assigned to.
+|AssignedTo|The SME user that self-assigns a ticket.
 |AssignedToObjectId|The AAD Object ID of the SME user that has self-assigned a ticket.
 |ThreadConversationId|The conversationId in the context of the SME team General channel.
 |KbEntryQuestion|The exact question that is stored in the knowledge base.
 |KbEntryResponse|The response that is tied to the question in the knowledge base.
-|OpenedByFirstName|The first name of the user who opened a ticket.
-|OpenedByObjectId|The AAD Object ID of the user that opened a ticket.
-|OpenedByUpn|The email address of the person who opened a ticket
-|EndUserTitle|The title of the end user request
+|OpenedByFirstName|The first name of the end user who opened a ticket.
+|OpenedByObjectId|The AAD Object ID of the end user who opened a ticket.
+|OpenedByUpn|The email address of the end user who opened a ticket
+|UserTitleText|The title of the end user request
