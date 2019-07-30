@@ -31,7 +31,7 @@ The **TicketInfo** table stores data about tickets (or requests) that are posted
 |Description|The description text that is written by the end user.
 |RequesterName|The name of the end user when a new ticket is created.
 |RequesterUserPrincipalName|The email address of the end user.
-|RequesterFirstName|The first name of the end user
+|RequesterGivenName|The first name of the end user
 |RequesterConversationId|The conversationId of the 1:1 chat between the end user and the FAQ++ bot.
 |SmeCardActivityId|The activityId when the new ticket adaptive card is posted in the General channel of the SME team.
 |SmeThreadConversationId|The conversationId in the SME team General channel at the time a new ticket is created.
