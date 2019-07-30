@@ -27,6 +27,7 @@ The **TicketInfo** table stores data about tickets (or requests) that are posted
 |TicketId|The ticket ID.
 |Status|An integer value.
 |Title|The end user title provided.
+|DateCreated|The date when a new ticket is created.
 |Description|The description text that is written by the end user.
 |RequesterName|The name of the end user when a new ticket is created.
 |RequesterUserPrincipalName|The email address of the end user.
