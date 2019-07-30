@@ -24,22 +24,21 @@ The **TicketInfo** table stores data about tickets (or requests) that are posted
 
 |Attribute | Comment|
 -----------|---------
-|RowKey|The RowKey is a random generated GUID which also represents the TicketId.
-|Timestamp|The date and time at which the ticket was created.
-|CardActivityId|This is the activityId which represents the activity of when a ticket has been created.
-|DateAssigned|The date which a ticket has been assigned to a SME.
-|DateCreated|The date which a new ticket has been created.
-|OpenedBy|The end user that has opened the newly created ticket.
-|OpenedByConversationId|The 1:1 conversation btween the bot and the end user in which the ticket was created and posted to the SME team.
-|Status|The status of the ticket which is one of two possible states: 0 for Open and 1 for Closed.
-|Text|The user provided text for the description.
-|TicketId|This is a random GUID which will be pivotal in updating the ticket status.
-|AssignedTo|The SME user that self-assigns a ticket.
-|AssignedToObjectId|The AAD Object ID of the SME user that has self-assigned a ticket.
-|ThreadConversationId|The conversationId in the context of the SME team General channel.
-|KbEntryQuestion|The exact question that is stored in the knowledge base.
-|KbEntryResponse|The response that is tied to the question in the knowledge base.
-|OpenedByFirstName|The first name of the end user who opened a ticket.
-|OpenedByObjectId|The AAD Object ID of the end user who opened a ticket.
-|OpenedByUpn|The email address of the end user who opened a ticket
-|UserTitleText|The title of the end user request
+|TicketId|The ticket ID.
+|Status|An integer value.
+|Title|The end user title provided.
+|Description|The description text that is written by the end user.
+|RequesterName|The name of the end user when a new ticket is created.
+|RequesterUserPrincipalName|The email address of the end user.
+|RequesterFirstName|The first name of the end user
+|RequesterConversationId|The conversationId of the 1:1 chat between the end user and the FAQ++ bot.
+|SmeCardActivityId|The activityId when the new ticket adaptive card is posted in the General channel of the SME team.
+|SmeThreadConversationId|The conversationId in the SME team General channel at the time a new ticket is created.
+|DateAssigned|The date when a SME user self-assigns a ticket.
+|AssignedToName|The name of the SME user who self-assigns a ticket.
+|AssignedToObjectId|The AAD Object ID of the SME user who self-assigns a ticket.
+|DateClosed|The date when a ticket is updated to the closed status.
+|LastModifiedByName|The name of the SME user who recently updated the ticket.
+|LastModifiedByObjectId|The AAD Object ID of the SME user who recently updated the ticket.
+|UserQuestion|The original question that has been asked by the end user.
+|KbEntryAnswer|The answer that is stored in the knowledge base.
