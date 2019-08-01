@@ -5,5 +5,6 @@ To help alleviate this situation, we are happy to bring you the FAQ++ app templa
 
 * [Solution overview](Solution-overview)
     * [Data stores](Data-stores)
+    * [Cost estimate](Cost-estimate)
 * Deploying the app
     * [Deployment guide](Deployment-guide)
