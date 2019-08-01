@@ -19,6 +19,7 @@ The app implements a conversation to interact with the end user to query the kno
 The user can interact with the FAQ++ bot using the following commands:
 1. Take a tour
 2. Ask an expert
+3. Share feedback
 
 ### Take a tour
 When an end user clicks on the command that reads *Take a tour*, a message is posted to the bot. The bot would then return a carousel of cards delineating the functionality.
@@ -27,8 +28,8 @@ When an end user clicks on the command that reads *Take a tour*, a message is po
 Whenever a user clicks on the command that reads *Ask an expert*, a message is posted to the bot. In response, the bot would post an adaptive card which contains a form. The form would let users input the following information: their first name, their company email address, and their question for the expert. At the bottom of the form would be a button that reads *Submit*.
 
 When the *Submit* button is clicked, the following actions happen:
-1. There is an inplace update - letting the user know that their question has been received and posted
-2. A message will be posted to the General channel of the SME team.
+1. The end user would receive a notification from the bot saying that their request has been shared with the SME team.
+2. A message will be posted to the General channel of the SME team which contains an adaptive card of the incoming request.
 
 # Messaging Extension
-The Messaging Extension is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0) and [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.2). The messaging extension would allow for SME users to be able to view tickets based on two criteria: status and date. 
+The Messaging Extension is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0) and [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.2). The messaging extension would allow for SME users to be able to view tickets based on various criteria.
