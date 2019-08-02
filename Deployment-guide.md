@@ -12,7 +12,18 @@ To begin, you will need:
 * A copy of the FAQ++ app GitHub repo (https://github.com/OfficeDev/microsoft-teams-faqplusplus-app)
 
 # Step 1: Register FAQ++ Microsoft Azure AD application
-Register two Azure AD applications in your tenant's directory: one for the FAQ++ Bot, and another for the configuration app.
+Register two Azure AD applications in your tenant's directory: one for the FAQ++ Bot, and another for the configuration app. Prior to having any apps registered, ensure to have a resource group properly created.
+
+1. Log in to the Azure Portal for your subscription, and go to the "App registrations" blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview).
+2. Click on "New registration" and create an Azure AD application.
+   1. **Name**: The name of your configuration application (i.e. "Configuration App")
+   2. **Supported account types**: Select "Account in this organizational directory only"
+   
+   ![image1](Images/azure-config-app-step1.png)
+
+   3. Copy the **ClientID** and **Tenant ID** values which will be used in the deployment. The ClientID is the application ID of the configuration web app. The TenantID is the tenant ID of your Azure subscription.
+   
+   ![image2](Images/azure-config-app-step3.png)
 
 # Step 2: Deploy to your Azure subscription
 
