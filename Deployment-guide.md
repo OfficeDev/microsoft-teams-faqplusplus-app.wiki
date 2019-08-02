@@ -8,9 +8,8 @@ To begin, you will need:
   * Azure search
   * QnAMaker cognitive service
   * Application Insights
+  * Valid UPN's list of the individuals who will need access to configuration web app.
 * A copy of the FAQ++ app GitHub repo (https://github.com/OfficeDev/microsoft-teams-faqplusplus-app)
-* A service account user that has access to the FAQ++ Configurator Web app
-  * We strongly recommend creating a new user specifically for FAQ++ Configuration, and grant that user access to **only** those users that you want to use the application.
 
 # Step 1: Register FAQ++ Microsoft Azure AD application
 Register two Azure AD applications in your tenant's directory: one for the FAQ++ Bot, and another for the configuration app.
