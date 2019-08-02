@@ -21,9 +21,13 @@ Register two Azure AD applications in your tenant's directory: one for the FAQ++
    
    ![image1](Images/azure-config-app-step1.png)
 
-   3. Copy the **ClientID** and **Tenant ID** values which will be used in the deployment. The ClientID is the application ID of the configuration web app. The TenantID is the tenant ID of your Azure subscription.
+   3. Copy the **Client ID** and **Tenant ID** values which will be used in the deployment. It is recommended that you copy these values into a text file, using an application like Notepad. The ClientID is the application ID of the configuration web app. The TenantID is the tenant ID of your Azure subscription.
    
    ![image2](Images/azure-config-app-step3.png)
+
+   4. Ensure that the for the Configuration Web App, the id_tokens authorization is enabled. To do so, after you have registered the configuration web app through app registrations, navigate to the tab that reads "Authentication" and in the middle pane scroll down to the point where the text reads "To enable the implicit grant flow, select the tokens you would like to be issued by the authorization endpoint:". Click on the check box that reads "ID tokens".
+
+    ![image3](Images/azure-config-app-step4.png)
 
 # Step 2: Deploy to your Azure subscription
 
