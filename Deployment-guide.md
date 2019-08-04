@@ -71,6 +71,33 @@ At this point you have 4 unique values:
 
 # Step 3: Finish setting up the configuration app
 1. Note the location of the configuration app that you deployed, which is `https://[BaseResourceName]-config.azurewebsites.net`. For example, if you chose "contosofaqplusplus" as the base name, the configuration app will be at `https://contosofaqplusplus-config.azurewebsites.net`
+2. Go back to the "App Registrations" page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview).
+3. Click on the application under the application list. Under "Manage", click on "Authentication" to bring up authentication settings.
+4. Add a new entry to "Redirect URIs":
+   i. **Type**: Web
+   ii. **Redirect URI**: Location (URL) of your configuration app. This is the URL from Step 3.1.
+5. Under "Implicit grant", check "ID tokens".
+6. Click "Save" to commit your changes.
+Remember that this should be done once for the configuration app only. 
 
-# Step 4: Create the Teams app packages
-For the FAQ++ App Template, we recommend creating two Teams app packages because the FAQ++ Bot is being used in both a personal scope and team scope. Therefore, there should be one Teams app package that contains the bot only. Another Teams app package would contain the messaging extension and bot - and that Teams app package would be sideloaded into the SME team.
+# Step 4: Configure the bot application settings
+`TODO: Adding the necessary steps for the configuration app and having the Channel and the KB`
+
+# Step 5: Create the Teams app packages
+The following steps would need to be repeated twice. One package would be sideloaded for a Team and the other Teams app package would be used in a personal scope.
+
+1. Open then `Manifest\manifest.json` file in a text editor.
+2. Change the placeholder fields in the manifest to values appropriate for your organization.
+   * `developer.name` ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#developer))
+   * `developer.websiteUrl`
+   * `developer.privacyUrl`
+   * `developer.termsOfUseUrl`
+3. Change the "botId" placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
+4. In the "validDomains" section, replace the placeholder with your Bot App Service's domain. This will be `[BaseResourceName].azurewebsites.net`. For example if you chose "contosofaqplusplus" as the base name, change the placeholder to `contosofaqplusplus.azurewebsites.net`.
+5. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
+   * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
+
+`TODO: Have the screenshot here`
+
+# Step 6: Run the apps in Microsoft Teams
+1. If your tenant has sideloading apps enabled, you can install your apps personally by following the instructions below:
