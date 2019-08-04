@@ -101,3 +101,9 @@ The following steps would need to be repeated twice. One package would be sidelo
 
 # Step 6: Run the apps in Microsoft Teams
 1. If your tenant has sideloading apps enabled, you can install your apps personally by following the instructions below:
+   * Upload the custom app package using the Store. Documentation can be found [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
+2. You can also upload it to your tenant's app catalog, so that it can be available for everyone in your tenant to install. Reference on how to do that can be found [here](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams)
+3. Run your messaging extension. Documentation is located [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#accessing-your-uploaded-messaging-extension)
+
+# Troubleshooting
+Please see our [Troubleshooting](Troubleshooting) page.
