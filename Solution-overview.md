@@ -22,7 +22,7 @@ The user can interact with the FAQ++ bot using the following commands:
 3. Share feedback
 
 ### Take a tour
-When an end user clicks on the command that reads *Take a tour*, a message is posted to the bot. The bot would then return a carousel of cards delineating the functionality.
+When an end user clicks on the command that reads *Take a tour*, a message is posted to the bot. The bot would then return a carousel of cards delineating the functionality in the personal scope.
 
 ### Ask an expert
 Whenever a user clicks on the command that reads *Ask an expert*, a message is posted to the bot. In response, the bot would post an adaptive card which contains a form. The form would let users input the following information: their first name, their company email address, and their question for the expert. At the bottom of the form would be a button that reads *Submit*.
@@ -30,6 +30,14 @@ Whenever a user clicks on the command that reads *Ask an expert*, a message is p
 When the *Submit* button is clicked, the following actions happen:
 1. The end user would receive a notification from the bot saying that their request has been shared with the SME team.
 2. A message will be posted to the General channel of the SME team which contains an adaptive card of the incoming request.
+
+### Share feedback
+The share feedback bot menu command would enable for the user to share feedback about the application as a whole. The details will not be tracked in the database. The execution flow is as follows:
+1. The user invokes the share feedback command through the bot menu.
+2. As a response, the bot will send the end user back a card where they are able to fill in the necessary details.
+3. Once the end user clicks on submit, the following occurs:
+ * The bot will notify the user that their feedback has been shared
+ * The bot will also post a message to the team notifying the team that an end user has shared feedback
 
 # Messaging Extension
 The Messaging Extension is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0) and [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.2). The messaging extension would allow for SME users to be able to view tickets based on various criteria.
