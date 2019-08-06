@@ -37,7 +37,7 @@ The share feedback bot menu command would enable for the user to share feedback 
 2. As a response, the bot will send the end user back a card where they are able to fill in the necessary details.
 3. Once the end user clicks on submit, the following occurs:
  * The bot will notify the user that their feedback has been shared
- * The bot will also post a message to the team notifying the team that an end user has shared feedback
+ * The bot will also post a message to the team notifying the team that an end user has shared feedback - and a card would render in the General channel of the SME team.
 
 # Messaging Extension
 The Messaging Extension is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0) and [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.2). The messaging extension would allow for SME users to be able to view tickets based on various criteria.
