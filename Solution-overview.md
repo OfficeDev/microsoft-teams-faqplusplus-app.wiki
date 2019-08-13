@@ -20,3 +20,4 @@ The FAQ Bot is built using [Bot Framework SDK v4 for .NET](https://docs.microsof
 For more details about adaptive cards, please refer to the [Adaptive Cards documentation](https://docs.microsoft.com/en-us/adaptive-cards/).
 
 ### Bot in personal scope
+The following features are available when the bot has been successfully installed in a personal scope:
