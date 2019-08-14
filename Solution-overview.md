@@ -31,4 +31,7 @@ This feature helps the user to ask a question to the bot, and the bot would quer
 
 A response UI card is shown to the user which will have the answer to the user question and is available with two action submit buttons.  
 * **Ask an expert** - submit action will render a UI card through which users can submit a question to the team if they need any additional support for their question. A ticket is created for the user question and a notification is sent to the channel where the team members are notified about the latest ticket details. Users will get timely updates on the status of their ticket (i.e. if the ticket is assigned, or closed). Users are always provided with an option to ask an expert again if their request has been closed.
-* **Share feedback** - submit action will render a UI card with a dropdown on feedback rating through which users can provide thier rating on the results from QnAMaker knowledge base and can optionally give a detailed description for the selected rating. 
+* **Share feedback** - submit action will render a UI card with a dropdown on feedback rating through which users can provide thier rating on the results from QnAMaker knowledge base and can optionally give a detailed description for the selected rating.
+* When there is no match found to the user question in the QnAMaker knowledge base, the user is provided with a UI card where they can directly post a question to the team.
+
+### Bot in Team Scope:
