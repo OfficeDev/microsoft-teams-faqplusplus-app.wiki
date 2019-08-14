@@ -42,7 +42,7 @@ At this point you have 4 unique values:
 # Step 2: Deploy to your Azure subscription
 1. Click on the "Deploy to Azure" button below.
    
-[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-list-search-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
+[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-faqplusplus-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 2. When prompted, log in to your Azure subscription.
 3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
@@ -74,8 +74,8 @@ At this point you have 4 unique values:
 2. Go back to the "App Registrations" page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview).
 3. Click on the application under the application list. Under "Manage", click on "Authentication" to bring up authentication settings.
 4. Add a new entry to "Redirect URIs":
-   i. **Type**: Web
-   ii. **Redirect URI**: Location (URL) of your configuration app. This is the URL from Step 3.1.
+    * **Type**: Web
+    * **Redirect URI**: Location (URL) of your configuration app. This is the URL from Step 3.1.
 5. Under "Implicit grant", check "ID tokens".
 6. Click "Save" to commit your changes.
 Remember that this should be done once for the configuration app only. 
