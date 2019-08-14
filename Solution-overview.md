@@ -35,3 +35,18 @@ A response UI card is shown to the user which will have the answer to the user q
 * When there is no match found to the user question in the QnAMaker knowledge base, the user is provided with a UI card where they can directly post a question to the team.
 
 ### Bot in Team Scope:
+The following features are available when the bot is installed in team scope:
+1. Welcome message and tour: As soon as the bot is installed in team scope, the team will receive a welcome message along with an action that reads "Team tour". When a member of the team clicks on that button, the bot will render a carousel of UI cards providing the information on how this bot works in the team scope.
+2. Team members can install the bot in personal scope and ask questions, but not by at-mentioning the bot in the team. When a team member at-mentions the bot in the team that the bot has been installed - it would be considered as an unrecognized input for the team scope. The bot responds by providing a message, and the action that reads "Team tour".
+3. The FAQ bot in the team scope will post notifications whenever additional expert help is required or whenever the end user has feedback to provide regarding answers that the bot retrieved from the QnAMaker knowledge base or has feedback about the application in general.
+4. Team members can directly engage the end users in a 1:1 chat to collect more information about the enquiries.
+5. Team members are able to self-assign queries, and updates are posted to the General channel with details which include but are not limited to: the team member handling the inquiry, the status of an inquiry
+
+## Messaging Extension
+The messaging extension is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0), [ASP.NET MVC 5](https://docs.microsoft.com/en-us/aspnet/mvc/mvc5), and [ASP.NET Web API 2](https://docs.microsoft.com/en-us/aspnet/web-api/index).  
+The app implements an [action-based command](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/messaging-extensions/create-extensions?tabs=typescript) to launch the search experience in a [task module](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/task-modules/task-modules-overview). The task module is an embedded page in which the user selects the list to search, then searches the list by entering a query string. The page sends the query string to a search endpoint on the app and then displays the current set of results. When the user has picked an item to share, the page [completes the messaging extension flow](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/messaging-extensions/create-extensions?tabs=typescript#compose-extension-result-response) by dropping a result card into the compose box.  
+The app exposes an endpoint that triggers a refresh of the knowledge bases, at the interval specified when the list was originally configured. A logic app pings this endpoint every 6 hours but note that we don't refreshe the knowledge base until after the configured refresh interval for the list has elapsed.
+
+## Configuration App
+The configuration app is a standard [ASP.NET MVC 5](https://docs.microsoft.com/en-us/aspnet/mvc/mvc5) web app. The configuration app will not be used frequently, so the included ARM template puts it in the same App Service Plan as the messaging extension and the QnAMaker search.  
+The configuration app offers Create/Read/Update/Delete (CRUD) operations on the set of stickers. When the admin is satisfied with the set of stickers to return, they update the stickers configuration file used by the messaging extension by pressing a button in the web app.
