@@ -21,3 +21,14 @@ For more details about adaptive cards, please refer to the [Adaptive Cards docum
 
 ### Bot in personal scope
 The following features are available when the bot has been successfully installed in a personal scope:
+1. Welcome message and tour: As soon as the bot is installed in a personal scope, the user will receive a welcome message along with the "Take a tour" action button. When the user clicks this button, the bot will reply rendering a carousel of UI cards providing information on how this bot works in the personal scope.
+2. Bot menu - an inverted dropdown list of 3 commands, which enables the user to interact with the bot in a more convenient manner. The following list below contains the available bot menu commands:  
+   * Ask an expert - user can directly interact through bot to a team to which the bot is added to.
+   * Share feedback - user can share feedback and provide a rating on overall bot app performance to the team
+   * Take a tour - users are provided a carousel of UI cards which helps them to understand how the bot works in personal scope.
+3. Querying QnAMaker Knowledgebases
+This feature helps the user to ask a question to the bot, and the bot would query a pre-configured knowledge base and responds to the user from the available question and answer pairs and threshold settings. The following are the features are available to the user when a question is asked to the bot.  
+
+A response UI card is shown to the user which will have the answer to the user question and is available with two action submit buttons.  
+* **Ask an expert** - submit action will render a UI card through which users can submit a question to the team if they need any additional support for their question. A ticket is created for the user question and a notification is sent to the channel where the team members are notified about the latest ticket details. Users will get timely updates on the status of their ticket (i.e. if the ticket is assigned, or closed). Users are always provided with an option to ask an expert again if their request has been closed.
+* **Share feedback** - submit action will render a UI card with a dropdown on feedback rating through which users can provide thier rating on the results from QnAMaker knowledge base and can optionally give a detailed description for the selected rating. 
