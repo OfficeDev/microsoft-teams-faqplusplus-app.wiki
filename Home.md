@@ -13,5 +13,5 @@ placeholder for GIFs>
 * Deploying the app
     * [Deployment guide](Deployment-guide)
     * [Troubleshooting](Troubleshooting)
-* [Best practices](Best-practices-when-using-Icebreaker)
+
 
