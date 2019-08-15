@@ -5,7 +5,7 @@ FAQ bot is a friendly Q&A bot that brings a human in the loop when it is unable 
 
 **Applicable scenarios:** FAQ Plus works really well for light weight QnA and helpdesk scenarios. It also works well to provide quick support when launching new projects/initiatives in the organization. 
 
-<placeholder for GIFs>
+placeholder for GIFs>
 
 * [Solution overview](Solution-overview)
     * [Data stores](Data-stores)
