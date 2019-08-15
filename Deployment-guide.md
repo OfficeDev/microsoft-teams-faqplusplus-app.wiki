@@ -68,6 +68,10 @@ At this point you have 4 unique values:
 8. Agree to the Azure terms and conditions by clicking on the check box "I agree to the terms and conditions stated above" located at the bottom of the page.
 9. Click on "Purchase" to start the deployment.
 10. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
+11. Once the deployment has finished, you would be directed to a page that has the following fields:
+    1. botId - This is the Microsoft Application ID for the FAQ Plus bot.
+    2. appDomain - This is the base domain for the FAQ Plus Bot.
+    3. configurationAppUrl - This is the URL for the configuration web application.
 
 # Step 3: Finish setting up the configuration app
 1. Note the location of the configuration app that you deployed, which is `https://[BaseResourceName]-config.azurewebsites.net`. For example, if you chose "contosofaqplusplus" as the base name, the configuration app will be at `https://contosofaqplusplus-config.azurewebsites.net`
