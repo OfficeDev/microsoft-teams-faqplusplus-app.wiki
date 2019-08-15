@@ -85,7 +85,25 @@ At this point you have 4 unique values:
 Remember that this should be done once for the configuration app only. 
 
 # Step 4: Configure the bot application settings
-`TODO: Adding the necessary steps for the configuration app and having the Channel and the KB`
+1. Once the configuration app has been correctly configured, navigate to the URL.
+2. You will be prompted to login with your credentials (assuming that your email address is one among the valid UPN list)
+3. After logging in, you would be presented with the following screenshot below:
+    ![image4](Images/config-web-app-login.png)
+4. To configure the Team ID, you would need to get the link to a Team from the Teams client. To do so, open Microsoft Teams, and navigate to the Team to be configured for receiving notifications from the bot. Your screen should resemble something like the below screenshot:
+   ![image5](Images/get-link-to-Team.png)
+Once you click on the text that reads "Get link to team", you would be given another prompt which resembles as follows:
+   ![image6](Images/link-to-team.png)
+5. You then proceed to paste the copied Team link into the configuration app near the field that reads "Team Id". Your screen on the configuration app should look like below:
+   ![image7](Images/fill-in-team-link.png)
+6. Proceed to obtain a Knowledge Base ID (or, KbId) from the QnAMaker resource. To create a knowledge base, please go [here](https://www.qnamaker.ai/Create). If you have not logged in to QnAMaker previously, you may be prompted to login. 
+7. Once you have created, and trained your knowledge base, you would need to publish it. Once the knowledge base has been published you would end up with a screenshot similar to the one below:
+   ![image8](Images/qnamaker-published-kb.png)
+8. The highlighted GUID in the above screenshot is the knowledge base Id. That value should be copied and pasted into the configuration app.
+9. Provide the values for the help tab text, and the welcome message text. After all of the information has been provided, your screen would resemble something similar to below:
+    ![image9](Images/configuration-web-app-filled.png)
+
+## Notes
+While configuring your FAQ Plus bot through configuration web app, there is a button that reads OK next to each input field. By clicking the button that reads OK, the information stored in each of those input fields is being saved in a database.
 
 # Step 5: Create the Teams app packages
 The following steps would need to be repeated twice. One package would be sideloaded for a Team and the other Teams app package would be used in a personal scope.
