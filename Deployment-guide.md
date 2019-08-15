@@ -119,7 +119,7 @@ The following steps would need to be repeated twice. One package would be sidelo
 5. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
    * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
 
-`TODO: Have the screenshot here`
+![image10](Images/file-explorer.png)
 
 # Step 6: Run the apps in Microsoft Teams
 1. If your tenant has sideloading apps enabled, you can install your apps personally by following the instructions below:
