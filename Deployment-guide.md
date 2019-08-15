@@ -92,8 +92,8 @@ The following steps would need to be repeated twice. One package would be sidelo
    * `developer.websiteUrl`
    * `developer.privacyUrl`
    * `developer.termsOfUseUrl`
-3. Change the "botId" placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
-4. In the "validDomains" section, replace the placeholder with your Bot App Service's domain. This will be `[BaseResourceName].azurewebsites.net`. For example if you chose "contosofaqplusplus" as the base name, change the placeholder to `contosofaqplusplus.azurewebsites.net`.
+3. Change the `<<botId>>` placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
+4. In the "validDomains" section, replace the `<<appDomain>>` with your Bot App Service's domain. This will be `[BaseResourceName].azurewebsites.net`. For example if you chose "contosofaqplusplus" as the base name, change the placeholder to `contosofaqplusplus.azurewebsites.net`.
 5. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
    * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
 
