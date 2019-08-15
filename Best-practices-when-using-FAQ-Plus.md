@@ -1,4 +1,3 @@
-# Best practices when setting up your knowledgebase
 
 * **Knowledge base quality:** A good bot experience for your end users is critically depended upon the quality of your knowledge base. Please refer to this links on helpful best practices on how to set up useful knowledge bases. 
 
