@@ -23,17 +23,17 @@ Register two Azure AD applications in your tenant's directory: one for the bot, 
     1. **Supported account types**: Select "Accounts in any organizational directory"
     1. Leave the "Redirect URI" field blank.
 
-    ![Azure AD app registration page](images/multitenant_app_creation.png)
+    ![Azure AD app registration page](Images/multitenant_app_creation.png)
 
 1. Click on the "Register" button.
 
 1. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-    ![Azure AD app overview page](images/multitenant_app_overview.png)
+    ![Azure AD app overview page](Images/multitenant_app_overview.png)
 
 1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and for the Expires selection, select **Never**. Click "Add".
 
-    ![Azure AD app overview page](images/multitenant_app_secret.png)
+    ![Azure AD app overview page](Images/multitenant_app_secret.png)
 
 1. Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -129,7 +129,7 @@ Use the following values when connecting to the QnA service:
 
 After [publishing the knowledge base](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/tutorials/create-publish-query-in-portal#publish-to-get-knowledge-base-endpoints), note the knowledge base ID (see screenshot).
 
-![Screenshot of the publishing page](images/kb_publishing.png)
+![Screenshot of the publishing page](Images/kb_publishing.png)
 
 Remember the knowledge base ID: we will need it in the next step.
 
