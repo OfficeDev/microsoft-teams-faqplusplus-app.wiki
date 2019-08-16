@@ -30,9 +30,9 @@ The recommended SKUs for a production environment are:
 
 **IMPORTANT:** This is only an estimate, based on the assumptions above. Your actual costs may vary.
 
-Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on 25 June 2019, for the West US 2 region.
+Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on 15 August 2019, for the West US 2 region.
 
-Use the [Azure Pricing Calculator](https://azure.com/e/9e3f2f56b59349149a2619b56413b8a0) to model different service tiers and usage patterns.
+Use the [Azure Pricing Calculator](https://azure.com/e/4ce8461223f440cf93db7760868fabcf) to model different service tiers and usage patterns.
 
 Resource                                    | Tier          | Load          | Monthly price
 ---                                         | ---           | ---           | --- 
