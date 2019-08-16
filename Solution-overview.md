@@ -8,9 +8,9 @@ The **FAQ Plus** application has the following main components:
     * The same bot also implements a messaging extension that lets members of the expert team search for tickets.
 * **Configuration Application**: An Azure App Service lets app admins configure the app.
 
-## QnAMaker
+## QnA Maker
 
-FAQ Plus uses QnAMaker to respond to user questions; in fact, you must have a QnA Maker knowledge base to start using FAQ Plus. The precision and recall of the bot responses to user questions are directly tied to the quality of the knowledge base, so it's important to follow QnA Maker's recommended [best practices](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/best-practices). Keep in mind that a good knowledge base requires curation and feedback: see [Development lifecycle of a knowledge base](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/development-lifecycle-knowledge-base).
+FAQ Plus uses QnA Maker to respond to user questions; in fact, you must have a QnA Maker knowledge base to start using FAQ Plus. The precision and recall of the bot responses to user questions are directly tied to the quality of the knowledge base, so it's important to follow QnA Maker's recommended [best practices](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/best-practices). Keep in mind that a good knowledge base requires curation and feedback: see [Development lifecycle of a knowledge base](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/development-lifecycle-knowledge-base).
 
 For more details about QnAMaker, please refer to the [QnAMaker documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/overview/overview).
 
