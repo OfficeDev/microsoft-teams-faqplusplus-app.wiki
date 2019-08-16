@@ -15,7 +15,7 @@ Experts team using FAQ Plus:
 
 * [Solution overview](Solution-overview)
     * [Data stores](Data-stores)
-    * [Telemetry](Telemetry)
+    * [Cost estimate](Cost-estimate)
 * Deploying the app
     * [Deployment guide](Deployment-guide)
     * [Troubleshooting](Troubleshooting)
