@@ -31,7 +31,7 @@ Register two Azure AD applications in your tenant's directory: one for the bot, 
 
     ![Azure AD app overview page](Images/multitenant_app_overview.png)
 
-1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and for the Expires selection, select **Never**. Click "Add".
+1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select an expiry time. Click "Add".
 
     ![Azure AD app overview page](Images/multitenant_app_secret.png)
 
