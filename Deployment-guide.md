@@ -70,7 +70,7 @@ We recommend that you copy these values into a text file, using an application l
      * Azure Search
 
 5. Enter a "Base Resource Name", which the template uses to generate names for the other resources.
-   * The app service names `[Base Resource Name]` and `[Base Resource Name]-config` must be available. For example, if you select `contosofaqplus` as the base name, the names `contosofaqplus` and `contosofaqplus-config` must be available (not taken); otherwise, the deployment will fail with a Conflict error.
+   * The app service names `[Base Resource Name]`, `[Base Resource Name]-config`, and `[Base Resource Name]-qnamaker` must be available. For example, if you select `contosofaqplus` as the base name, the names `contosofaqplus`, `contosofaqplus-config`, and `contosofaqplus-qnamaker` must be available (not taken); otherwise, the deployment will fail with a Conflict error.
    * Remember the base resource name that you selected. We will need it later.
 
 6. Fill in the various IDs in the template:
