@@ -4,6 +4,8 @@
   * https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/best-practices
   * https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/cognitive-services/QnAMaker/Concepts/best-practices.md
 
+Tip: If you don't have the complete knowledge base ready, here is a Teams FAQ URL[Teams Frequently Asked Questions Link](https://support.office.com/en-us/article/faq-f4644010-d5fa-4055-b42a-6a5317316e18)Teams FAQ URL that works well with QnA Maker.
+
 * **Managing user expectations:** The bot always keeps the end user apprised of the status of their requests. For example, the bot will notify end user any time the status changes (e.g. from unassigned to assigned). You should also leverage the help tab text to define and set expectations for requestors. For example, if you goal is to answer all queries within 24 hours, mention that within the help tab.
 
 * **Setting your Expert team up for success:** Similar to knowledge base quality, the success of this app in your organization also depends hugely on the team of specialists/Subject Matter Experts you have. You would want to make sure they can reap the full benefits of this app in helping end users. Following are the items you should consider:
