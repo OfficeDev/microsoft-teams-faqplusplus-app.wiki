@@ -119,6 +119,7 @@ We recommend that you copy these values into a text file, using an application l
 # Step 4: Create the QnA Maker knowledge base
 
 Create a knowledge base, following the instructions in the [QnA Maker documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/tutorials/create-publish-query-in-portal#create-a-knowledge-base).
+Tip: If you don't have the complete knowledge base ready, here is a [Teams FAQ URL](https://support.office.com/en-us/article/faq-f4644010-d5fa-4055-b42a-6a5317316e18) that works well with QnA Maker. 
 
 Skip the first step, "Create a QnA service in Microsoft Azure", because the ARM template that you deployed in Step 2 already created the QnA service. Proceed directly to the next step, "Connect your QnA service to your KB".
 
