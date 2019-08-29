@@ -10,7 +10,7 @@ All these resources are created in your Azure subscription. None are hosted dire
 # Storage account
 
 ## ConfigurationInfo Table
-The **ConfigurationInfo** table stores data about the necessary configurations that are required for the bot. The following attributes are stored:
+The **ConfigurationInfo** table stores data about the necessary configurations that are required for the bot. The table has the following rows.
 
 |Attribute | Comment|
 -----------|---------
@@ -20,7 +20,7 @@ StaticTabText | The static tab text, would be the standard text that is displaye
 WelcomeMessage | The welcome message is a configurable text that the bot would send to the user the very first time that a user installs the bot in a personal scope.
 
 ## TicketInfo Table
-The **TicketInfo** table stores data about tickets (or requests) that are posted to the SME Team by the bot on behalf of a user. The following attributes are stored:
+The **TicketInfo** table stores data about tickets (or requests) that are posted to the SME Team by the bot on behalf of a user. Each row in the table has the following columns:
 
 |Attribute | Comment|
 -----------|---------
